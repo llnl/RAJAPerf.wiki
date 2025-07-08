@@ -5,7 +5,9 @@
 > ...
 
 * Tier 1 Kernels
-> ...
+> Foo
+> Bar
+> Baz
 
 * Tier 2 Kernels
 >...
