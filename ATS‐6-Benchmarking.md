@@ -1,4 +1,4 @@
-#### ATS-6 Benchmarking: 7-8-2025 Webex
+#### ATS-6 Benchmarking: 2025-07-08 Webex
 
 * What would be most useful for applications to get from vendors w.r.t. RAJAPerf?
   * ...
