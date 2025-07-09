@@ -15,6 +15,10 @@
   * Stress shared memory usage by increasing order of one of the MARBL-based kernels
   * Shared memory version of LTIMES? What is covered by Kripke?
   * Add high-dimensional tensor contraction?
+  * Vendor-supplied BLAS1/2 (sparse) batched versions -- how to address
+
+* What metrics do we want to require (FOM)?
+  * Throughput plots
 
 * Questions for Olga/benchmarking team
   * When do we have to freeze/release the code?
@@ -22,7 +26,7 @@
   * How many kernels can we have in Tier 1? Tier 2?
 
 * Tier 1 Kernels
-  * FEMSWEEP (Apps)
+  * FEMSWEEP (Apps) -- lots of things to make it Tier 1 ready...
   * others, if we can have more than one?
 
 * Tier 2 Kernels
