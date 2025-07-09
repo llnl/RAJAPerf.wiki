@@ -14,6 +14,8 @@
   * Add a kernel to represent a MARBL case that we don't cover currently (slight modification of MASS3DEA)?
   * Stress shared memory usage by increasing order of one of the MARBL-based kernels
   * Shared memory version of LTIMES? What is covered by Kripke?
+    * No usage of shared memory in Kripke
+    * There is a RAJA version of LTimes with shared memory https://github.com/LLNL/RAJA/blob/develop/benchmark/ltimes.cpp#L1529-L1594. Maybe we can adapt and add it to PerfSuite.
   * Add high-dimensional tensor contraction?
   * Vendor-supplied BLAS1/2 (sparse) batched versions -- how to address
 
