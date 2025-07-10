@@ -1,1 +1,3 @@
-Welcome to the RAJAPerf wiki!
+Developer Notes:
+* [[Release-CheckList]]
+* [[ATS-6 benchmarking]]
