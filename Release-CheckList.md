@@ -1,0 +1,1 @@
+This page lists the steps to follow to publish a new RAJA Perf release.
