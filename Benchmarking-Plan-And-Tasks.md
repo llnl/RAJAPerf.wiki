@@ -4,12 +4,12 @@ Tasks to complete prior to RFP
 1. Set target release date for RAJA Perf & decide if we also need a RAJA release to support the RAJA Perf release
 2. Determine Kernels to add or enhance
   * Work to do on transport sweep
-  * LTIMES with shared memory (new kernel or "tunings")
-  * Geometry kernel
-  * Computational patterns from MCT
+  * LTIMES with shared memory (new kernel or "tunings"?)
+  * Geometry kernel from Jeff G. (release in progress)
   * Missing important cases for LED??
   * Missing important cases for MRP??
   * Missing important cases for MAPP??
+  * Computational patterns from MCT??
   * Others?
 3. Determine what we want in Tier 1
   * All of Apps group?
