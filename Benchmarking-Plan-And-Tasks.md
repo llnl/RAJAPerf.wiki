@@ -3,13 +3,15 @@ This is a work-in-progress...
 Tasks to complete prior to RFP
 1. Set target release date for RAJA Perf & decide if we also need a RAJA release to support the RAJA Perf release
 2. Determine Kernels to add or enhance
-  * Work to do on transport sweep
-  * LTIMES with shared memory (new kernel or "tunings"?)
-  * Geometry kernel from Jeff G. (release in progress)
-  * Missing important cases for LED??
-  * Missing important cases for MRP??
-  * Missing important cases for MAPP??
-  * Computational patterns from MCT??
+  * What work needs to be done on transport sweep kernel (FEMSWEEP)?
+  * Add GPU tunings of LTIMES that use shared memory?  Anything else to add for DT?
+  * Jeff G. would like to add two Geometry kernels, one from Carter and one from Overlink. NOTE: Jeff is working on releasing his standalone test codes
+  * We have LED kernels ENERGY and PRESSURE. Modify or add others (e.g., hourglass filter)?
+  * We have MRP kernels DEL_DOT_VEC_2D, NODAL_ACCUMULATION_3D, VOL3D, ZONAL_ACCUMULATION_3D. Modify or add others? NOTE: Brian P. is comfortable with Laghos representing Lagrange hydro
+  * We have MAPP kernels CONVECTION3DPA, DIFFUSION3DPA, MASS3DEA, MASS3DPA. Modify or add others?
+  * We've briefly discussed adding some kernels that represent interesting computational patterns in MCT. No work on this has been done yet.
+  * We have HALO_EXCHANGE kernel variants that represent kernel fusion in MPI message packing/unpacking. NOTE: Jason thinks these are sufficient to represent the kernel fusion use case and thinks the RAJA Perf kernels are easier for vendors to work with than Comb.
+  * We have EDGE3D kernel from Boba.
   * Others?
 3. Determine what we want in Tier 1
   * All of Apps group?
