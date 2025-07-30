@@ -1,6 +1,5 @@
-This is a work-in-progress...
+## Tasks to complete prior to RFP. NOTE: This is a work-in-progress...
 
-Tasks to complete prior to RFP
 1. Set target release date for RAJA Perf & decide if we also need a RAJA release to support the RAJA Perf release
 2. Determine Kernels to add or enhance
   * What work needs to be done on transport sweep kernel (FEMSWEEP)?
